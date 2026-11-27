@@ -115,7 +115,7 @@ export default function Home() {
       {/* Bottom Image */}
      <div className="mt-6 w-full">
   <img
-    src="https://i.ibb.co/5HybPw7/file-00000000db3482118834cf4740e2776c.png"
+    src="https://i.ibb.co/0RnQP1ZD/1000076195-removebg-preview-1.png"
     alt="offer"
     className="w-full h-auto object-cover block"
   />
